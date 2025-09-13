@@ -1,0 +1,1 @@
+{u'pvplucy@jabber.ru': {u'adventure@conference.jabber.ru': {'from': u'aboabdelmalek@xmpp.ru/sawim hacker-alkobra'}, u'egypt-syria@conference.xmpp.ru': {'from': u'aboabdelmalek@xmpp.ru/sawim hacker-alkobra'}, u'syriatalk@conference.jabber.ru': {'from': u'aboabdelmalek@xmpp.ru/sawim hacker-alkobra'}}}

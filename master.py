@@ -1,0 +1,1 @@
+{'aboabdelmalek@xmpp.ru': 100, u'*_\u0432l\u03b1c\u043ac\u03c3\u0432\u044f\u03b1_*@jabber.ru': 100}
